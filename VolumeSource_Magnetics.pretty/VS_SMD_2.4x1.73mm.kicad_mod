@@ -13,4 +13,9 @@
   (fp_rect (start -1.6 -1.115) (end 1.6 1.115) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
   (pad "1" smd roundrect (at -0.942 0) (size 0.816 1.592) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
   (pad "2" smd roundrect (at 0.942 0) (size 0.816 1.592) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
+  (model "${KICAD_USER_3DMODEL_DIR}/VolumeSource_Magnetics.3dshapes/VS_SMD_2.4x1.73mm.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )
